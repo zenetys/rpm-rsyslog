@@ -469,6 +469,9 @@ OPTIONS=(
   %make_install pkglibdir=%{_libdir}/rsyslog
 )
 rm -f %{buildroot}%{_libdir}/rsyslog/*.la
+# already shipped by %doc COPYING*
+rm -f %{buildroot}%{_docdir}/rsyslog/COPYING.BSD-3-Clause
+rmdir %{buildroot}%{_docdir}/rsyslog
 
 gzip %{buildroot}%{_mandir}/*/*.[0-9]
 
